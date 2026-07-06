@@ -1,0 +1,7 @@
+myenv
+.ipynb_checkpoints/
+myenv/
+venv/
+__pycache__/
+*.pyc
+.dist/
